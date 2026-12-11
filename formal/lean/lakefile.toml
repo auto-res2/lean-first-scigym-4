@@ -22,3 +22,6 @@ name = "Judge"
 
 [[lean_lib]]
 name = "Values"
+
+[[lean_lib]]
+name = "PaperClaims"
