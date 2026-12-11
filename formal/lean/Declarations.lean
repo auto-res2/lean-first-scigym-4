@@ -4,4 +4,4 @@ import SpecificationTemplate
 open MlReliabilityConditions
 
 -- 実行する実験コードの commit
-def declaredCommit : String := "b6d9148f8e95db4bb9811c69389071afe8059eb4"
+def declaredCommit : String := "896b52fc1b08afe538bbca61faf37da27376b968"
