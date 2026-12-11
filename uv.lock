@@ -901,6 +901,7 @@ version = "0.1.0"
 source = { virtual = "." }
 dependencies = [
     { name = "pyarrow" },
+    { name = "pydantic" },
     { name = "pygraphviz" },
     { name = "scigym" },
 ]
@@ -908,6 +909,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "pyarrow" },
+    { name = "pydantic" },
     { name = "pygraphviz", specifier = "==2.0.4" },
     { name = "scigym", git = "https://github.com/h4duan/SciGym?rev=88a7b93609e35b6ecb4eb343d816d6ff09256c6a" },
 ]

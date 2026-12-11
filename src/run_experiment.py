@@ -1,4 +1,4 @@
-"""実験の入口。データセットを読み、提案のひな形とベースラインのひな形の、それぞれで、問題を名前の順に 1 つずつ通す。
+"""実験の入口。データセットを読み、提案のひな形とベースラインのひな形の、それぞれで、問題をファイルの行の順に 1 つずつ通す。
 設定値は、ここで決めて、各工程の関数に渡す。LLM の API は、同時に 1 つだけ呼ぶ（推論サーバーのリクエストの同時処理数は 1）。"""
 import ctypes
 import sysconfig
@@ -49,7 +49,7 @@ LLM_SETTINGS = {"endpoint_path": "/chat/completions", "model": "Qwen3-0.6B-Q8_0"
 INVALID_SUBMISSION_ERROR = 1.0
 OUTPUT_FILE = "results/metrics.json"
 
-rows = sorted(steps.load_scigym(DATASET_FILE), key=lambda row: dict(row)["folder_name"])
+rows = steps.load_scigym(DATASET_FILE)
 metrics = {}
 branches = [("proposed", "Proposed", PROPOSED_TEMPLATE, steps.create_prompt_proposed, steps.ask_proposed, steps.extract_proposed,
              steps.evaluate_proposed, steps.mean_proposed),

@@ -15,7 +15,7 @@
   ],
   "parallelism": {
     "threadCount": 8,
-    "processCount": 2,
+    "processCount": 4,
     "gpuCount": 0
   },
   "datasets": [
@@ -115,5 +115,11 @@
   "watch_reads": [
     "data",
     "results"
+  ],
+  "literature": [
+    {
+      "source": "arXiv:2507.02083v2",
+      "url": "https://arxiv.org/e-print/2507.02083v2"
+    }
   ]
 }

@@ -6,6 +6,7 @@ dependencies = [
     "scigym",
     "pygraphviz==2.0.4",
     "pyarrow",
+    "pydantic",
 ]
 
 [tool.uv]
