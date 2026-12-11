@@ -14,7 +14,7 @@
     "src"
   ],
   "parallelism": {
-    "threadCount": 4,
+    "threadCount": 8,
     "processCount": 2,
     "gpuCount": 0
   },
