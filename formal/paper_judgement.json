@@ -1,0 +1,122 @@
+{
+ "children": [
+  {
+   "children": [
+    {
+     "children": [
+      {
+       "children": [],
+       "kind": "R",
+       "name": "L01.checkoutRecorded",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "kind": "R",
+       "name": "DigestMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "kind": "R",
+       "name": "L01.parsed",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "kind": "R",
+       "name": "L01.converted",
+       "reason": "",
+       "verdict": "axiom"
+      },
+      {
+       "children": [],
+       "kind": "R",
+       "name": "L01.commitMatches",
+       "reason": "",
+       "verdict": "true"
+      },
+      {
+       "children": [],
+       "kind": "R",
+       "name": "L01.declarationBeforeRun",
+       "reason": "",
+       "verdict": "true"
+      }
+     ],
+     "kind": "L01",
+     "name": "L01",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [],
+     "kind": "R",
+     "name": "WritesPaper.builtFromJudgedCommit",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [],
+     "kind": "R",
+     "name": "WritesPaper.sentencesPointToNodes",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [],
+     "kind": "R",
+     "name": "WritesPaper.embeddedValuesMatch",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [],
+     "kind": "R",
+     "name": "WritesPaper.noWrittenNumbers",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [],
+     "kind": "R",
+     "name": "WritesPaper.judgedSame",
+     "reason": "",
+     "verdict": "false"
+    },
+    {
+     "children": [],
+     "kind": "R",
+     "name": "WritesPaper.mainClaimStated",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [],
+     "kind": "R",
+     "name": "WritesPaper.falseNodesNegated",
+     "reason": "",
+     "verdict": "true"
+    },
+    {
+     "children": [],
+     "kind": "R",
+     "name": "WritesPaper.mainNotRewritten",
+     "reason": "",
+     "verdict": "true"
+    }
+   ],
+   "kind": "C",
+   "name": "WritesPaper",
+   "reason": "",
+   "verdict": "false"
+  }
+ ],
+ "kind": "T",
+ "name": "TP",
+ "reason": "",
+ "verdict": "false"
+}
