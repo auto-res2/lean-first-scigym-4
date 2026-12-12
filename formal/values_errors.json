@@ -1,0 +1,3 @@
+{
+ "agentLog": "CalledProcessError: Command '['git', 'fetch', '--quiet', 'origin', '+refs/heads/agent-log:refs/remotes/origin/agent-log']' returned non-zero exit status 128."
+}
